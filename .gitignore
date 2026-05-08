@@ -1,0 +1,18 @@
+# Go
+*.exe
+*.test
+*.out
+vendor/
+go.sum
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.env
